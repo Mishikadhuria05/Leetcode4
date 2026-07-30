@@ -23,6 +23,9 @@ class Solution {
             }
         }
 
+
+        
+
         linkedlist23 dummy = new linkedlist23(-1);
         linkedlist23 current = dummy;
 
